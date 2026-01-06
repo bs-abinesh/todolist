@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "804339027586",
+    "project_id": "todolist-1f3d7",
+    "storage_bucket": "todolist-1f3d7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:804339027586:android:25fd30ae85b7b52d8e2e9b",
+        "android_client_info": {
+          "package_name": "com.abinesh.todolist"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "804339027586-p6ak2qteeb1bkfku486nfns5uik68vr1.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.abinesh.todolist",
+            "certificate_hash": "589d02b783b5fbaeceb0ac07ea336cbed4a0efc0"
+          }
+        },
+        {
+          "client_id": "804339027586-i1l15b5hfcojko2s8h5s7sigs2k170ge.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCTcWXRDRqlkc1fuHxKmCSZF6QyVoR_yyY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "804339027586-i1l15b5hfcojko2s8h5s7sigs2k170ge.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "804339027586-lue8l0slv8i1p25p27uisoaidmvubekr.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.abinesh.todolist"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
